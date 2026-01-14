@@ -1,0 +1,289 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #100e0e;
+  color: white;
+}
+.content-about {
+  padding: 4rem;
+  display: flex;
+  justify-content: center;
+}
+.back a svg {
+  position: absolute;
+  top: 20px;
+  left: 5%; /* relatif ke lebar container */
+  width: 30px;
+  height: 30px;
+  color: #d0d0d0;
+  transition: 0.5s;
+}
+.back a svg:hover {
+  color: #fceb00;
+}
+
+.about-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* jarak antara gambar dan teks */
+  max-width: 1000px;
+  flex-wrap: wrap; /* supaya responsif di layar kecil */
+}
+
+.content-about img {
+  width: 400px;
+  height: 480px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.content-paragraf {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin-left: 20px;
+  line-height: 2rem;
+  margin-left: 4rem;
+}
+
+.content-paragraf h1 {
+  font-size: 2rem;
+  margin-top: 5px;
+}
+
+.content-paragraf h4 {
+  font-size: 1.2rem;
+  margin: 0.2rem 0;
+  color: #878787;
+}
+
+.content-paragraf p {
+  font-size: 1rem;
+  margin-top: 15px;
+  line-height: 1.6;
+  color: #d0d0d0;
+}
+.list-container {
+  max-width: 700px;
+}
+
+.list-item {
+  display: flex; /* ganti grid jadi flex */
+  align-items: flex-start; /* biar icon & teks sejajar vertikal */
+  gap: 10px; /* jarak antara icon & teks */
+  margin-top: 20px;
+}
+.list-item svg {
+  margin-right: 10px;
+  width: 28px;
+  height: 28px;
+  stroke: rgb(236, 184, 120);
+  flex-shrink: 0;
+  stroke-width: 2.5; /* default 2, bisa dibesarkan */
+}
+.list-item p {
+  margin: 0;
+}
+.button-click {
+  max-width: 500px;
+}
+.button-click button {
+  width: 150px;
+  border-radius: 50px;
+  cursor: pointer;
+  height: 50px;
+  margin-top: 40px;
+  margin-right: 50px;
+  font-weight: 600;
+  border: 1px solid white;
+  transition: 0.3s;
+}
+.button-click button.b1 {
+  color: white;
+  background-color: #ecb878;
+  border: 1px solid #ecb878;
+  transition: 0.3s;
+}
+.button-click button.b1:hover {
+  background-color: rgb(202, 173, 134);
+}
+hr {
+  width: 90%;
+  margin: 20px auto;
+}
+/* content-footer start */
+.content-footer {
+  max-width: 95%;
+  margin: auto;
+  padding: 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: flex-start; /* sejajarkan ikon & teks dari atas */
+  justify-content: space-around;
+  gap: 20px; /* jarak antar item */
+  flex-wrap: wrap; /* biar responsif di layar kecil */
+  padding: 10px;
+}
+
+.content-item {
+  display: flex;
+  align-items: flex-start; /* ikon + teks sejajar di atas */
+  gap: 12px;
+  max-width: 250px; /* batasi lebar tiap blok */
+}
+
+.content-item svg {
+  border: 1px solid white;
+  padding: 15px;
+  border-radius: 50px;
+  width: 35px;
+  height: 35px;
+  stroke: rgb(236, 184, 120); /* ubah warna garis */
+  stroke-width: 2.2;
+  flex-shrink: 0;
+}
+
+.text-content {
+  padding: 5px 0;
+}
+
+.text-content h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.text-content p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* media query laptop  */
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #100e0e;
+  color: white;
+}
+
+/* TABLET (max-width: 991px) */
+@media screen and (max-width: 992px) {
+  .content-about img {
+    width: 250px;
+    height: 300px;
+  }
+
+  .content-paragraf h1 {
+    font-size: 1.5rem;
+  }
+
+  .content-paragraf h4 {
+    font-size: 1rem;
+  }
+
+  .content-paragraf p {
+    font-size: 0.9rem;
+  }
+  .button-click {
+    display: flex;
+  }
+  .button-click button {
+    width: 125px;
+    height: 45px;
+  }
+
+  .content-wrapper {
+    justify-content: space-evenly;
+    gap: 40px;
+  }
+
+  .text-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .text-content p {
+    font-size: 0.8rem;
+  }
+  .content-wrapper {
+    display: flex;
+    justify-content: space-evenly;
+  }
+  .content-item svg {
+    width: 25px;
+    height: 25px;
+    padding: 10px;
+    border-radius: 100%;
+  }
+  .content-item h3 {
+    font-size: 0.9rem;
+  }
+  .content-item p {
+    font-size: 0.6rem;
+  }
+}
+
+/* HANDPHONE (max-width: 599px) */
+
+@media screen and (max-width: 599px) {
+  .content-about {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+  }
+
+  .content-about img {
+    width: 180px;
+    height: 200px;
+    margin-bottom: 1rem;
+  }
+
+  .content-paragraf {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .content-paragraf h1 {
+    font-size: 1.3rem;
+  }
+
+  .content-paragraf p {
+    font-size: 0.85rem;
+  }
+
+  .button-click {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .button-click button {
+    font-size: 0.7rem;
+    width: 110px;
+    height: 37px;
+    margin: 10px 0;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .content-item {
+    max-width: 100%;
+    justify-content: center;
+  }
+
+  .text-content p {
+    font-size: 0.8rem;
+  }
+}

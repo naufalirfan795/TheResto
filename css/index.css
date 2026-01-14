@@ -1,0 +1,438 @@
+:root {
+  --primary: #e51a1a;
+  --bgnav: #100e0e;
+  --colorfooter: #0066ff;
+  --button: #582e00;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bgnav);
+  color: white;
+}
+
+/*navbar*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background-color: var(--bgnav);
+  border-bottom: 1px solid white;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+.navbar .navbar-logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  font-style: italic;
+}
+.navbar .navbar-logo span {
+  color: var(--primary);
+}
+.navbar .navbar-nav a {
+  color: #fff;
+  display: inline-block;
+  font-size: 1.3rem;
+  margin: 0 1rem;
+}
+.navbar .navbar-nav a:hover {
+  color: var(--primary);
+}
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.1rem solid var(--primary);
+  transform: scaleX(0);
+  transition: 0.3s linear;
+}
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+/* Navbar End */
+/* Content-Home */
+.content-home {
+  display: grid;
+  place-items: center; /* Center horizontal & vertical */
+  background-image: url("../img/hamza-nouasria-mlcLeB4z-DY-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+.content-home::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 20%;
+  background: linear-gradient(
+    0deg,
+    rgba(1, 1, 3, 1) 8%,
+    rgba(255, 255, 255, 0) 50%
+  );
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center horizontal */
+  justify-content: center;
+  text-align: center; /* Center text */
+  width: 100%; /* Full width agar tetap center */
+  gap: 10px; /* Jarak antar teks & button */
+}
+
+.content-home .content-paragraf h4 {
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.content-home .content-paragraf h1 {
+  font-size: 50px;
+  font-style: italic;
+  text-align: center;
+}
+
+.content-home .content-paragraf h1 span {
+  color: var(--primary);
+}
+
+.content-home .content-paragraf p {
+  margin-top: 10px;
+  font-variant: small-caps;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.content-home button {
+  margin-top: 20px;
+  font-weight: 700;
+  color: white;
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: var(--button);
+  border: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.content-home button:hover {
+  transform: scale(1.05);
+  background-color: var(
+    --button-hover,
+    #444
+  ); /* fallback kalau var belum ada */
+}
+
+/* tentang kami */
+.content-about {
+  padding: 6rem 7% 1.4rem;
+  background-color: black;
+}
+.content-about .about-paragraf h4 {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 10px;
+  margin-top: 50px;
+}
+.content-about .about-paragraf h1 {
+  text-align: center;
+  font-variant: small-caps;
+  font-weight: 500;
+  font-size: 40px;
+  margin-bottom: 100px;
+}
+.content-about .about-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.content-about .box-aboutme h4 {
+  margin-top: 70px;
+}
+.content-about .box-aboutme p {
+  margin-top: -60px;
+  margin-bottom: 40px;
+}
+.content-about .box-aboutme button {
+  width: 110px;
+  height: 50px;
+  justify-content: center;
+  cursor: pointer;
+  background-color:#ecb878;
+  color: white;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background-color 0.2s ease;
+}
+.box-aboutme button:hover {
+  transform: scale(1.1);
+  background-color: var(
+    --button-hover,
+    #d4a45f
+  ); /* fallback kalau var belum ada */
+}
+.content-about .about-box .box-aboutme {
+  border: 1px solid black;
+  width: 350px;
+  height: 450px;
+  background-color: #262d46;
+}
+.content-about .about-box img {
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 350px;
+  height: 450px;
+  margin: 0px 15px;
+}
+.box-aboutme button a {
+  color: white;
+}
+/* content-menu */
+.content-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 100px auto;
+  padding: 20px 0;
+}
+
+.menu-wrapper {
+  display: flex;
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.img-menu img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px; /* opsional biar lebih cantik */
+}
+
+.menu-head {
+  line-height: 1.6;
+  width: 100%;
+  max-width: 600px;
+}
+
+.menu-head h2 {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.menu-head h3 {
+  font-variant: small-caps;
+  font-weight: 400;
+  margin: 5px 0;
+}
+
+.menu-head h4 {
+  font-weight: 600;
+  color: #a0a0a0;
+  margin-top: 10px;
+}
+.menu-list .price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ecb878;
+  background-color: #0b1012; /* samakan dengan background */
+  padding-left: 10px;
+  z-index: 1;
+}
+.menu-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin: 15px 0 5px;
+}
+.menu-list::before {
+  content: "";
+  position: absolute;
+  left: 230px;
+  right: 0;
+  top: 50%;
+  border-bottom: 1px solid #ecb878;
+  z-index: 0;
+}
+.button-menu button {
+  width: 120px;
+  height: 40px;
+  color: white;
+  background-color: #ecb878;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  margin-top: 50px;
+  transition: 0.3s;
+}
+
+.button-menu button:hover {
+  background-color: #d4a45f;
+}
+
+/* contact start */
+.contact-menu {
+  padding: 60px 20px;
+  background-color: rgb(23, 23, 23);
+  min-height: 100vh; /* lebih aman daripada fixed height */
+  align-items: center;
+}
+.contact-wrapper {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+  gap: 60px; /* jarak antar kolom*/
+}
+.contact-info {
+  flex: 1;
+  max-width: 50%;
+  padding: 10px;
+}
+.contact-info h4 {
+  color: #ecb878;
+}
+.contact-info p {
+  margin-top: 20px;
+}
+.contact-details {
+  max-width: 60%;
+  flex: 1;
+  padding: 10px;
+}
+.info-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ini untuk 2 kolom*/
+  gap: 20px 30px; /* jarak antar baris dan kolom*/
+  margin-top: 10px;
+  padding: 30px;
+  border-bottom: 1px solid #523e25;
+}
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px; /* jarak icon dan font*/
+  color: white;
+}
+.info-item svg {
+  width: 25px;
+  height: 25px;
+  stroke: #ecb878;
+  flex-shrink: 0; /* agar icon tidak mengecil*/
+}
+.info-item p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+.footer-contact {
+  margin-top: 20px;
+  text-align: center;
+}
+.footer-contact h4 {
+  color: white;
+}
+.medsos-list {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.medsos-list a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.medsos-list a:hover {
+  transform: scale(1.1);
+}
+.medsos-list svg {
+  color: #ecb878;
+}
+.medsos-list svg:hover {
+  color: white;
+}
+.detail-contact {
+  margin-bottom: 30px;
+}
+.input-data-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1px;
+}
+.form-group label span {
+  color: #ecb878;
+}
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #fff;
+}
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  background: #1c1c1c;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 4px;
+}
+.form-row button {
+  width: 120px;
+  height: 40px;
+  cursor: pointer;
+  background-color: #ecb878;
+  font-style: oblique;
+  transition: 0.5s;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+.form-row button:hover {
+  background-color: #d4a45f;
+}
+
+/* contact end */

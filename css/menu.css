@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url("../img/back-menu.jpg");
+  background-color: #0d0d0d; /* fallback jika gambar gagal */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #f5f5f5; /* teks terang karena bg gelap */
+  line-height: 1.6;
+  min-height: 100vh;
+}
+/* head content start*/
+.head-content {
+  height: 180px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+  text-align: center;
+}
+.head-content h3 {
+  font-style: italic;
+  letter-spacing: 1px;
+  color: #ccc;
+}
+.head-content h1 {
+  font-weight: 600;
+  font-size: 50px;
+  letter-spacing: 2px; /* untuk spacing jarak antar huruf*/
+  line-height: 1.8; /* untuk spacing jarak antar line huruf*/
+  color: #fceb00;
+}
+/* head content end*/
+
+/* back */
+.back a svg {
+  position: absolute;
+  top: 20px;
+  left: 5%; /* relatif ke lebar container */
+  width: 30px;
+  height: 30px;
+  color: #d0d0d0;
+  transition: 0.5s;
+}
+.back a svg:hover {
+  color: #fceb00;
+}
+/* content menu start */
+.content-menu {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; /* agar wrapper di tengah */
+  align-items: flex-start;
+  padding: 20px 0;
+}
+.menu-wrapper {
+  width: 100%;
+  max-width: 1200px;
+}
+.list-menu {
+  width: 100%;
+  max-width: 1200px;
+}
+.menu-item {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  margin: 20px auto;
+  /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
+  max-width: 1200px;
+  margin: 20px;
+  padding: 20px;
+}
+/* .menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(236, 184, 120, 0.4);
+} */
+.box-menu {
+  border: 2px solid white;
+  width: 400px;
+  min-height: 320px;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+}
+
+.box-menu h2 {
+  text-align: center;
+  color: #fceb00;
+  border-bottom: 2px solid white;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* Layout daftar menu */
+.box-paragraf-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Setiap baris menu */
+.menu-line {
+  display: flex;
+  justify-content: space-between;
+  line-height: 2;
+  font-size: 1rem;
+}
+
+.menu-line span:last-child {
+  color: #fceb00;
+}
+
+/* Bagian gambar */
+.img-menu {
+  width: 350px;
+  height: 350px;
+  flex-shrink: 0;
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+  overflow: hidden;
+}
+
+.img-menu img {
+  padding: 40px;
+  width: 105%;
+  height: 100%;
+  object-fit: cover;
+}
+/* content menu end */
+
+/* media query */
+/* media query laptop  */
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #100e0e;
+  color: white;
+}
+
+/* TABLET (max-width: 991px) */
+@media screen and (max-width: 992px) {
+  .head-content h3 {
+    font-size: 1.1rem;
+  }
+  .head-content h1 {
+    font-size: 2.5rem;
+  }
+  .back a svg {
+    width: 25px;
+  }
+  .img-menu img {
+    padding: 60px;
+    width: 105%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .box-menu {
+    width: 380px;
+    min-height: 300px;
+  }
+  .box-menu h2 {
+    font-size: 1.4rem;
+  }
+  .box-menu span {
+    font-size: 0.9rem;
+  }
+}
+
+/* HANDPHONE (max-width: 599px) */
+
+@media screen and (max-width: 599px) {
+  .head-content h3 {
+    margin-top: 25px;
+    font-size: 1rem;
+  }
+  .head-content h1 {
+    font-size: 2.4rem;
+  }
+  .back a svg {
+    width: 20px;
+  }
+  .img-menu img {
+    padding: 60px;
+    width: 105%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .box-menu {
+    width: 380px;
+    min-height: 300px;
+  }
+  .box-menu h2 {
+    font-size: 1.4rem;
+  }
+  .box-menu span {
+    font-size: 0.9rem;
+  }
+}

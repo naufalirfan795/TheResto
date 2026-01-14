@@ -1,0 +1,137 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #000000; /* teks terang karena bg gelap */
+  line-height: 1.6;
+  min-height: 100vh;
+  background-color: aliceblue;
+}
+
+.container-wrapper {
+  border: 1px solid black;
+  padding: 30px;
+  min-height: 100vh;
+}
+.back a svg {
+  position: absolute;
+  top: 20px;
+  left: 5%; /* relatif ke lebar container */
+  width: 30px;
+  height: 30px;
+  color: #403c06;
+  transition: 0.5s;
+}
+.back a svg:hover {
+  color: #8d8404;
+}
+.head-content {
+  padding: 20px;
+  text-align: center;
+}
+.head-content h1 {
+  font-size: 3rem;
+}
+.head-content p {
+  color: rgb(82, 82, 82);
+  font-weight: 500;
+}
+.content-team {
+  padding: 40px;
+}
+
+.team {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 220px;
+  transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+}
+
+/* Gambar di atas */
+.team-member img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Caption di bawah gambar */
+.caption-bidang {
+  width: 100%;
+  background-color: #fff;
+  padding: 10px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Bagian atas caption (icon + username) */
+.caption-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.caption-top svg {
+  background-color: #000;
+  color: #fff;
+  width: 35px;
+  height: 35px;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.caption-top span {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* Bagian bawah caption (nama + jabatan + arrow) */
+.caption-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.caption-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.caption-info p {
+  color: #777;
+  font-size: 0.85rem;
+  margin-top: -2px;
+}
+
+.caption-info svg {
+  color: #0048ff;
+  margin-top: 10px;
+  width: 3rem;
+  height: 2rem;
+}
